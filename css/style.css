@@ -1,0 +1,40 @@
+body{
+   
+    background-color: #191818;
+    color: rgb(36, 39, 42);
+}
+#texto1{
+    font-size: 50px;
+    margin: 0px;
+    text-align: center;/* alinha o texto no centro */
+}
+#texto2{
+    color:rgb(75, 14, 14);
+    text-align: center;
+    margin-top: 0px;
+    margin-bottom: 50px;
+}
+#divisao1 {
+    display: flex;
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+    text-align: center; /* Garante que o iframe será centralizado dentro do container */
+}
+#divisao2{
+    display: flex;
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+    
+}
+#botao1{
+    padding: 20px;
+    background-color: hwb(0 0% 100%);
+    color:#ff0000;
+    font-size:25px;
+    font-weight: bold;
+    border-radius: 20px;
+    border: 0px;
+    margin-top:50px;
+    font-family: Apple Chancery, cursive;
+    cursor: pointer;
+}
